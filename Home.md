@@ -1,1 +1,1 @@
-[4. Software Architektur](4. Software Architektur)
+[4. Software Architektur](4.-Software-Architektur)
