@@ -1,1 +1,6 @@
+[1. Aufgabenstellung](4.-Software-Architektur)
+[2. Konzept](4.-Software-Architektur)
+[3. Reverse Engineering](4.-Software-Architektur)
 [4. Software Architektur](4.-Software-Architektur)
+[5. Umsetzung](4.-Software-Architektur)
+[5. Umsetzung](4.-Software-Architektur)
